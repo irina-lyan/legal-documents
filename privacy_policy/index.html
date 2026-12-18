@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Политика конфиденциальности сервиса ZUNO. Информация об обработке персональных данных и контакты администратора.">
+  <title>Политика конфиденциальности — ZUNO</title>
+  <style>
+    :root {
+      --ink: #172738; --muted: #657587; --border: #e6edf2;
+      --surface: #ffffff; --bg: #f5f8fb; --accent: #147c95;
+      --accent-soft: #eaf6f8; --radius: 18px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 40px; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      background: var(--bg); color: var(--ink); font-size: 15.5px; line-height: 1.75;
+      -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid #68c6d9; outline-offset: 3px; border-radius: 4px; }
+    .masthead { background: linear-gradient(115deg, #102d43 0%, #174c61 65%, #1d6572 100%); color: white; }
+    .masthead-inner { max-width: 1180px; margin: auto; padding: 24px 28px 64px; }
+    .brand { display: inline-flex; gap: 12px; align-items: center; text-decoration: none; color: white; }
+    .brand-mark { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center;
+      background: #e3f7f5; color: #145a64; font-size: 20px; font-weight: 850; border-radius: 11px; }
+    .brand-name { font-size: 20px; font-weight: 800; letter-spacing: .085em; line-height: 1; }
+    .head-eyebrow { color: #b5dce1; letter-spacing: .12em; font-weight: 700;
+      font-size: 11px; text-transform: uppercase; margin: 55px 0 12px; }
+    h1 { font-size: clamp(29px, 4vw, 45px); line-height: 1.16; letter-spacing: -.035em; margin: 0; font-weight: 750; }
+    .head-caption { font-size: 16px; color: #cbdde5; max-width: 650px; margin: 18px 0 0; }
+    .layout { max-width: 1180px; margin: -32px auto 80px; position: relative; padding: 0 28px;
+      display: grid; grid-template-columns: 252px minmax(0, 1fr); align-items: start; gap: 22px; }
+    .sidebar, .policy { background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); box-shadow: 0 10px 40px rgba(19, 53, 78, .045); }
+    .sidebar { position: sticky; top: 24px; padding: 24px 15px 20px; }
+    .toc-heading { margin: 0 12px 14px; font-size: 12px; text-transform: uppercase; color: var(--muted);
+      font-weight: 750; letter-spacing: .075em; }
+    .toc { display: flex; flex-direction: column; gap: 2px; }
+    .toc-link { display: flex; align-items: baseline; gap: 12px; color: #52657a; border-radius: 9px;
+      padding: 9px 11px; text-decoration: none; font-size: 13px; font-weight: 500; line-height: 1.45; }
+    .toc-link:hover { background: var(--accent-soft); color: #135c70; }
+    .toc-number { color: #9dafbc; font-size: 11px; font-weight: 750; min-width: 21px; }
+    .toc-contact { border-top: 1px solid var(--border); margin-top: 9px; padding-top: 14px; }
+    .policy { padding: clamp(24px, 4.5vw, 62px); }
+    .intro { margin: 0 0 36px; border-left: 3px solid #65bdd2; padding: 2px 0 2px 20px; }
+    .intro-text { margin: 0 0 14px; font-size: 16px; line-height: 1.8; }
+    .intro-text:last-child { margin-bottom: 0; }
+    .policy-section { margin-top: 38px; padding-top: 4px; }
+    .policy-section + .policy-section { border-top: 1px solid var(--border); padding-top: 29px; }
+    h2 { margin: 0 0 19px; font-size: 23px; line-height: 1.35; letter-spacing: -.025em; font-weight: 760; }
+    .policy-section p { margin: 0 0 13px; color: #384b5c; line-height: 1.75; overflow-wrap: anywhere; }
+    .clause-number { font-weight: 750; color: #237b8e; white-space: nowrap; }
+    .contact-section { padding-top: 30px; }
+    .contact-details { background: #eff8fa; border: 1px solid #d5edf0; border-radius: 14px;
+      padding: 25px 28px; }
+    .contact-details p { margin: 0 0 7px; color: #234556; }
+    .contact-details p:first-child { font-weight: 750; font-size: 17px; color: #173c50; margin-bottom: 12px; }
+    .contact-details p:last-child { margin-bottom: 0; }
+    .page-footer { max-width: 1180px; margin: -46px auto 48px; color: #738392;
+      padding: 0 30px; font-size: 12px; }
+    @media (max-width: 870px) {
+      .layout { grid-template-columns: 1fr; gap: 14px; }
+      .sidebar { position: static; padding: 15px; }
+      .toc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; }
+      .toc-contact { border: 0; padding-top: 9px; margin-top: 0; }
+    }
+    @media (max-width: 560px) {
+      .masthead-inner { padding: 20px 17px 58px; }
+      .head-eyebrow { margin-top: 42px; }
+      .head-caption { font-size: 14px; }
+      .layout { padding: 0 12px; margin-top: -28px; }
+      .policy { padding: 27px 19px; }
+      .sidebar { padding: 14px 9px; }
+      .toc-heading { margin-left: 10px; }
+      .toc { grid-template-columns: 1fr; }
+      h2 { font-size: 20px; }
+      .intro { padding-left: 14px; }
+      .intro-text { font-size: 15px; }
+      .contact-details { padding: 18px; }
+      .page-footer { padding: 0 17px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      body { background: white; color: black; font-size: 11pt; }
+      .masthead { background: white; color: black; }
+      .masthead-inner { padding: 12pt 0 18pt; }
+      .brand { color: black; } .brand-mark { border: 1px solid #888; background: white; }
+      .head-eyebrow, .head-caption, .sidebar, .page-footer { display: none; }
+      .layout { display: block; padding: 0; margin: 0; }
+      .policy { border: 0; padding: 0; box-shadow: none; }
+      .policy-section { break-inside: auto; } h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand" aria-label="ZUNO"><span class="brand-mark" aria-hidden="true">Z</span><span class="brand-name">ZUNO</span></div>
+      <p class="head-eyebrow">Правовые документы</p>
+      <h1>Политика конфиденциальности</h1>
+      <p class="head-caption">Информация об обработке персональных данных пользователей сервиса ZUNO</p>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Навигация по документу">
+      <p class="toc-heading">Содержание документа</p>
+      <nav class="toc">
+        <a href="#section-1" class="toc-link"><span class="toc-number">01</span><span>Общие положения</span></a>
+<a href="#section-2" class="toc-link"><span class="toc-number">02</span><span>Состав обрабатываемой информации</span></a>
+<a href="#section-3" class="toc-link"><span class="toc-number">03</span><span>Цели обработки персональных данных</span></a>
+<a href="#section-4" class="toc-link"><span class="toc-number">04</span><span>Принципы обработки персональных данных</span></a>
+<a href="#section-5" class="toc-link"><span class="toc-number">05</span><span>Обработка персональных данных</span></a>
+<a href="#section-6" class="toc-link"><span class="toc-number">06</span><span>Права Пользователя</span></a>
+<a href="#section-7" class="toc-link"><span class="toc-number">07</span><span>Обязанности Администратора</span></a>
+<a href="#section-8" class="toc-link"><span class="toc-number">08</span><span>Ограничение действия Политики</span></a>
+<a href="#section-9" class="toc-link"><span class="toc-number">09</span><span>Заключительные положения</span></a>
+<a href="#contacts" class="toc-link toc-contact"><span class="toc-number">↗</span><span>Контакты</span></a>
+      </nav>
+    </aside>
+    <main class="policy" id="content">
+      <div class="intro">
+        <p class="intro-text">При регистрации на Сервисе ZUNO Пользователь (физическое лицо) принимает решение о предоставлении своих персональных данных Администратору и дает согласие на их обработку Администратором в соответствии с принципами, в целях и способами, указанными в настоящем документе (далее - Политика).</p>
+<p class="intro-text">В случае отказа Пользователя предоставить запрашиваемые персональные данные, регистрация на Сервисе не производится.</p>
+      </div>
+    <section class="policy-section" id="section-1" aria-labelledby="heading-1">
+      <h2 id="heading-1">1. Общие положения</h2>
+      <p><span class="clause-number">1.1.</span> Пользователь предоставляет Администратору право совершать действия по обработке персональных данных как с использованием средств автоматизации, в том числе в сети интернет, так и без их использования.</p>
+      <p><span class="clause-number">1.2.</span> К таким действиям относятся: сбор, запись, систематизация, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передача (распространение, предоставление, доступ), обезличивание, блокирование, удаление и уничтожение персональных данных.</p>
+      <p><span class="clause-number">1.3.</span> Пользователь соглашается обеспечить точность, достаточность, а в необходимых случаях и актуальность представляемых Администратором Персональных данных по отношению к целям их обработки.</p>
+    </section>
+    <section class="policy-section" id="section-2" aria-labelledby="heading-2">
+      <h2 id="heading-2">2. Состав обрабатываемой информации</h2>
+      <p>В состав обрабатываемой информации входит:</p>
+      <p><span class="clause-number">2.1.</span> Персональная информация, предоставляемая Пользователем самостоятельно, включая: имя, адрес электронной почты, платежную информацию и другие данные.</p>
+      <p><span class="clause-number">2.2.</span> Техническая и статистическая информация:</p>
+      <p><span class="clause-number">2.2.1.</span> IP-адрес компьютера Пользователя, место и время доступа;</p>
+      <p><span class="clause-number">2.2.2.</span> информация, предоставляемая браузером Пользователя, в том числе тип устройства, версия браузера, операционная система, данные направляющего сайта и пр.</p>
+      <p><span class="clause-number">2.3.</span> Информация о действиях Пользователя на Сервисе.</p>
+    </section>
+    <section class="policy-section" id="section-3" aria-labelledby="heading-3">
+      <h2 id="heading-3">3. Цели обработки персональных данных</h2>
+      <p><span class="clause-number">3.1.</span> Целью обработки персональных данных Пользователя является надлежащее выполнение обязательств Администратором перед Пользователем в рамках Пользовательского соглашения, которое заключается между Администратором и Пользователем.</p>
+      <p><span class="clause-number">3.2.</span> Пользователь соглашается с тем, что Администратор вправе использовать его персональные данные в целях:</p>
+      <p><span class="clause-number">3.2.1.</span> передачи персональных данных платежным системам и платежным посредническим организациям при осуществлении платежей в рамках функционала Сервиса;</p>
+      <p><span class="clause-number">3.2.2.</span> реализации партнерских и иных программ, связанных с рассылкой рекламной информации по электронной почте, по телефону и другими возможными способами;</p>
+      <p><span class="clause-number">3.2.3.</span> сравнения персональной информации для подтверждения ее точности и проверки третьими лицами в случаях, предусмотренных законодательством;</p>
+      <p><span class="clause-number">3.2.4.</span> предотвращения случаев мошенничества и других злоупотреблений, а также для расследования таких случаев;</p>
+      <p><span class="clause-number">3.2.5.</span> проведения статистических и иных исследований, на основе обезличенных данных;</p>
+      <p><span class="clause-number">3.2.6.</span> разрешения споров, сбора отзывов и выявления неисправностей;</p>
+      <p><span class="clause-number">3.2.7.</span> улучшения качества работы Сервиса, удобства его использования и разработки нового функционала.</p>
+    </section>
+    <section class="policy-section" id="section-4" aria-labelledby="heading-4">
+      <h2 id="heading-4">4. Принципы обработки персональных данных</h2>
+      <p>Действия Администратора осуществляются на основе следующих принципов:</p>
+      <p><span class="clause-number">4.1.</span> Законная и справедливая основа обработки персональных данных.</p>
+      <p><span class="clause-number">4.2.</span> Обработка персональных данных в соответствии с конкретными, заранее определенными и законными целями.</p>
+      <p><span class="clause-number">4.3.</span> Недопущение объединения баз данных, содержащих персональные данные, обработка которых осуществляется в целях, несовместимых между собой.</p>
+      <p><span class="clause-number">4.4.</span> Соответствие содержания и объема персональных данных заявленным целям обработки.</p>
+      <p><span class="clause-number">4.5.</span> Точность, достаточность, актуальность и достоверность персональных данных.</p>
+      <p><span class="clause-number">4.6.</span> Законность технических мер, направленных на обработку персональных данных.</p>
+      <p><span class="clause-number">4.7.</span> Разумность и целесообразность обработки персональных данных.</p>
+      <p><span class="clause-number">4.8.</span> Хранение персональных данных не дольше, чем того требуют цели их обработки или в течение срока согласия Пользователя.</p>
+      <p><span class="clause-number">4.9.</span> Обрабатываемые персональные данные подлежат уничтожению либо обезличиванию по достижении целей обработки, или в случае утраты необходимости в достижении этих целей.</p>
+    </section>
+    <section class="policy-section" id="section-5" aria-labelledby="heading-5">
+      <h2 id="heading-5">5. Обработка персональных данных</h2>
+      <p><span class="clause-number">5.1.</span> Администратор производит обработку персональных данных с согласия Пользователя как своими силами и средствами, так и с привлечением третьих лиц.</p>
+      <p><span class="clause-number">5.2.</span> Обработка персональных данных Пользователя начинается с момента их получения.</p>
+      <p><span class="clause-number">5.3.</span> Сбор персональных данных осуществляется следующими способами:</p>
+      <p><span class="clause-number">5.3.1.</span> Предоставление персональных данных их субъектами при заполнении соответствующих форм на Сервисе.</p>
+      <p><span class="clause-number">5.3.2.</span> Автоматический сбор информации о Пользователе с помощью технологий и сервисов: веб-протоколы, файлов &quot;cookie&quot;, веб-отметки, которые запускаются только при вводе Пользователем своих данных.</p>
+      <p><span class="clause-number">5.4.</span> Хранение и использование персональных данных:</p>
+      <p><span class="clause-number">5.4.1.</span> Персональные данные Пользователя хранятся исключительно на защищенных надлежащим образом электронных носителях и обрабатываются автоматизированными системами.</p>
+      <p><span class="clause-number">5.4.2.</span> Срок хранения персональных данных Пользователя на сервере Администратора составляет тридцать шесть (36) месяцев с момента их получения.</p>
+      <p><span class="clause-number">5.5.</span> Передача персональных данных. Администратор не передает персональные данные третьим лицам без согласия Пользователя, за исключением случаев, когда информация является общедоступной или передача осуществляется:</p>
+      <p><span class="clause-number">5.5.1.</span> Поставщикам услуг в целях выполнения обязательств по соответствующему договору, при соблюдении ими условий обработки персональных данных, закрепленных в Политике.</p>
+      <p><span class="clause-number">5.6.</span> Блокирование персональных данных. Администратор оставляет за собой право временно прекратить обработку персональных данных (за исключением случаев, если обработка необходима для уточнения персональных данных).</p>
+      <p><span class="clause-number">5.7.</span> Уничтожение персональных данных. Персональные данные Пользователя могут быть уничтожены Администратором в случае:</p>
+      <p><span class="clause-number">5.7.1.</span> наличия угрозы безопасности Сервиса;</p>
+      <p><span class="clause-number">5.7.2.</span> нарушения Пользователем положений Соглашения;</p>
+      <p><span class="clause-number">5.7.3.</span> по запросу Пользователя, направленного на адрес электронной почты Администратора.</p>
+    </section>
+    <section class="policy-section" id="section-6" aria-labelledby="heading-6">
+      <h2 id="heading-6">6. Права Пользователя</h2>
+      <p><span class="clause-number">6.1.</span> Пользователь имеет право на получение информации об обработке персональных данных о нем, в том числе содержащей:</p>
+      <p><span class="clause-number">6.1.1.</span> подтверждение факта обработки персональных данных;</p>
+      <p><span class="clause-number">6.1.2.</span> правовые основания обработки персональных данных;</p>
+      <p><span class="clause-number">6.1.3.</span> цели и применяемые Администратором способы обработки персональных данных;</p>
+      <p><span class="clause-number">6.2.</span> Пользователь может отозвать согласие на обработку персональных данных, удалив свой Аккаунт или написав Администратору по электронной почте на адрес: <a href="mailto:order@zunoservice.ru">order@zunoservice.ru</a></p>
+    </section>
+    <section class="policy-section" id="section-7" aria-labelledby="heading-7">
+      <h2 id="heading-7">7. Обязанности Администратора</h2>
+      <p><span class="clause-number">7.1.</span> Предоставлять Пользователю по его просьбе информацию, касающуюся обработки его персональных данных либо предоставить Пользователю обоснованный отказ.</p>
+      <p><span class="clause-number">7.2.</span> По требованию Пользователя уточнять обрабатываемые персональные данные, блокировать или удалять, если персональные данные являются неполными, устаревшими, неточными, незаконно полученными или не являются необходимыми для заявленной цели обработки.</p>
+      <p><span class="clause-number">7.3.</span> В случае отзыва Пользователем согласия на обработку персональных данных прекратить их обработку и уничтожить персональные данные в срок, не превышающий тридцати дней с даты поступления указанного отзыва, за исключением случаев, когда обработка может быть продолжена в соответствии с законодательством.</p>
+    </section>
+    <section class="policy-section" id="section-8" aria-labelledby="heading-8">
+      <h2 id="heading-8">8. Ограничение действия Политики</h2>
+      <p><span class="clause-number">8.1.</span> Действие Политики распространяется исключительно на Сервис, и не применяется к другим сайтам.</p>
+      <p><span class="clause-number">8.2.</span> Пользователь обязан разумно и ответственно подходить к размещению собственных персональных данных на Сервисе. Администратор не несет ответственности за действия третьих лиц, получивших доступ к персональным данным Пользователя по вине последнего.</p>
+    </section>
+    <section class="policy-section" id="section-9" aria-labelledby="heading-9">
+      <h2 id="heading-9">9. Заключительные положения</h2>
+      <p><span class="clause-number">9.1.</span> Администратор имеет право вносить изменения в текст Политики. При внесении изменений в актуальной редакции указывается дата последнего обновления.</p>
+    </section>
+    <section class="policy-section contact-section" id="contacts" aria-labelledby="heading-contacts">
+      <h2 id="heading-contacts">Контактная информация и реквизиты:</h2>
+      <div class="contact-details">
+      <p class="contact-line">ООО «Стройресурс»</p>
+      <p class="contact-line">ИНН 5022055884</p>
+      <p class="contact-line">КПП 502201001</p>
+      <p class="contact-line">ОГРН 1185022002626</p>
+      <p class="contact-line">Адрес: 140411, Московская область, г. о. Коломна, г. Коломна, пр-кт Кирова, д. 64А, помещ. 29/30</p>
+      <p class="contact-line">Email: <a href="mailto:order@zunoservice.ru">order@zunoservice.ru</a></p>
+      </div>
+    </section>
+    </main>
+  </div>
+  <footer class="page-footer">ZUNO · Правовые документы</footer>
+</body>
+</html>
